@@ -1,0 +1,97 @@
+    /* step 1 */
+    * {
+        margin: -20px;
+        padding: 0px;
+    }
+
+    body {
+        background-image: url(praroz.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+    }
+
+    #first {
+        color: chocolate;
+        padding-left: 175px;
+        padding-top: 60px;
+    }
+
+    #second {
+        list-style-position: unset;
+        list-style: none;
+        color: rgb(244, 245, 247);
+        display: inline-flex;
+        padding-left: 450px;
+    }
+
+    ul li {
+        padding-right: 130px;
+    }
+    
+    .third {
+        color: white;
+        font-size: 35px;
+        text-align: left;
+        padding-left: 175px;
+        padding-top: 185px;
+    }
+
+    #third1 {
+        color: #ff7200;
+    }
+
+    .forth {
+        color: white;
+        font-size: x-large;
+        padding-left: 175px;
+        padding-top: 40px;
+
+    }
+
+    .fifth {
+        width: 140px;
+        height: 30px;
+        color: white;
+        background-color: #ff7200;
+        border-radius: 10px;
+    }
+
+    .search {
+
+        display: inline-table;
+        background: rgba(0, 0, 0, 0, 6);
+        border: 1.5px solid#ff7200;
+        width: 200px;
+        height: 30px;
+        background-color: transparent;
+        color: aliceblue;
+        padding-left: 20px;
+        border-radius: 5px;
+        padding-right: 50px;
+    }
+
+    .search1{
+        display: inline-table;
+        height: 32.5px;
+        width: 90px;
+        background-color:#ff7200;
+        color: white;
+        border-radius: 5px;
+        padding-left: px;
+
+    }
+
+    .userlogin{
+        display:inline-flex;
+        padding-left: 1230px;
+        
+    }
+
+    .userlogin input{
+        padding:10px ;
+        
+    }
+
+
+    
